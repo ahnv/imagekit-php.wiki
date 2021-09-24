@@ -19,6 +19,11 @@ PHPUnit\Framework\TestCase
 |[testEvaluateSimilarity](#imagekittesttestevaluatesimilarity)|Test Similarity|
 |[testGetAuthenticationParametersWithToken](#imagekittesttestgetauthenticationparameterswithtoken)|Generate Authentication Parameters With Token|
 |[testPHashDistance](#imagekittesttestphashdistance)|Test Phash Distance|
+|[testPHashDistanceEmptyPhash1](#imagekittesttestphashdistanceemptyphash1)|Test Phash Distance|
+|[testPHashDistanceEmptyPhash2](#imagekittesttestphashdistanceemptyphash2)|Test Phash Distance|
+|[testPHashDistanceInvalidPhash1](#imagekittesttestphashdistanceinvalidphash1)|Test Phash Distance|
+|[testPHashDistanceInvalidPhash2](#imagekittesttestphashdistanceinvalidphash2)|Test Phash Distance|
+|[testPHashDistancePhashesLengthNotEqual](#imagekittesttestphashdistancephasheslengthnotequal)|Test Phash Distance|
 |[test__constructFailedEmptyPrivateKey](#imagekittesttest__constructfailedemptyprivatekey)|Failed initialization Missing Private Key|
 |[test__constructFailedEmptyPublicKey](#imagekittesttest__constructfailedemptypublickey)|Failed initialization Missing Public Key|
 |[test__constructFailedEmptyTransformationPosition](#imagekittesttest__constructfailedemptytransformationposition)|Failed initialization Missing Transformation Position|
@@ -438,6 +443,126 @@ Generate Authentication Parameters With Token
 
 ```php
 public testPHashDistance (void)
+```
+
+Test Phash Distance
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testPHashDistanceEmptyPhash1
+
+**Description**
+
+```php
+public testPHashDistanceEmptyPhash1 (void)
+```
+
+Test Phash Distance
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testPHashDistanceEmptyPhash2
+
+**Description**
+
+```php
+public testPHashDistanceEmptyPhash2 (void)
+```
+
+Test Phash Distance
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testPHashDistanceInvalidPhash1
+
+**Description**
+
+```php
+public testPHashDistanceInvalidPhash1 (void)
+```
+
+Test Phash Distance
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testPHashDistanceInvalidPhash2
+
+**Description**
+
+```php
+public testPHashDistanceInvalidPhash2 (void)
+```
+
+Test Phash Distance
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testPHashDistancePhashesLengthNotEqual
+
+**Description**
+
+```php
+public testPHashDistancePhashesLengthNotEqual (void)
 ```
 
 Test Phash Distance

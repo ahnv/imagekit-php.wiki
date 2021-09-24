@@ -41,6 +41,12 @@ Use pHash to find similar or duplicate images
 
 
 
+**Throws Exceptions**
+
+
+`\Exception`
+
+
 <hr />
 
 
