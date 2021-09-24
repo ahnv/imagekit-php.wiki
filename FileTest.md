@@ -26,6 +26,14 @@ PHPUnit\Framework\TestCase
 |[testCopyFileWhenDestinationIsEmpty](#filetesttestcopyfilewhendestinationisempty)||
 |[testCopyFileWhenSourceIsEmpty](#filetesttestcopyfilewhensourceisempty)||
 |[testDeleteFileWhenSuccessful](#filetesttestdeletefilewhensuccessful)||
+|[testDeprecatedBulkFileDeleteByIdsWhenSuccessful](#filetesttestdeprecatedbulkfiledeletebyidswhensuccessful)||
+|[testDeprecatedGetFileDetailsWithValidFileId](#filetesttestdeprecatedgetfiledetailswithvalidfileid)||
+|[testDeprecatedGetFileMetaDataDetails](#filetesttestdeprecatedgetfilemetadatadetails)||
+|[testDeprecatedPurgeCacheApi](#filetesttestdeprecatedpurgecacheapi)||
+|[testDeprecatedPurgeCacheApiStatusStatus](#filetesttestdeprecatedpurgecacheapistatusstatus)||
+|[testDeprecatedPurgeFileCacheApi](#filetesttestdeprecatedpurgefilecacheapi)||
+|[testDeprecatedPurgeFileCacheApiStatusStatus](#filetesttestdeprecatedpurgefilecacheapistatusstatus)||
+|[testDeprecatedUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed](#filetesttestdeprecatedupdatefiledetailswhenfileidtagsandcustomparameterispassed)||
 |[testGetDetailsWithEmptyFileId](#filetesttestgetdetailswithemptyfileid)||
 |[testGetFileDetailsWithValidFileId](#filetesttestgetfiledetailswithvalidfileid)||
 |[testGetFileMetaDataDetails](#filetesttestgetfilemetadatadetails)||
@@ -625,6 +633,198 @@ exactly $count times.|
 
 ```php
  testDeleteFileWhenSuccessful (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedBulkFileDeleteByIdsWhenSuccessful
+
+**Description**
+
+```php
+ testDeprecatedBulkFileDeleteByIdsWhenSuccessful (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedGetFileDetailsWithValidFileId
+
+**Description**
+
+```php
+ testDeprecatedGetFileDetailsWithValidFileId (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedGetFileMetaDataDetails
+
+**Description**
+
+```php
+ testDeprecatedGetFileMetaDataDetails (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedPurgeCacheApi
+
+**Description**
+
+```php
+ testDeprecatedPurgeCacheApi (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedPurgeCacheApiStatusStatus
+
+**Description**
+
+```php
+ testDeprecatedPurgeCacheApiStatusStatus (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedPurgeFileCacheApi
+
+**Description**
+
+```php
+ testDeprecatedPurgeFileCacheApi (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedPurgeFileCacheApiStatusStatus
+
+**Description**
+
+```php
+ testDeprecatedPurgeFileCacheApiStatusStatus (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testDeprecatedUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed
+
+**Description**
+
+```php
+ testDeprecatedUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed (void)
 ```
 
 

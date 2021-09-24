@@ -24,6 +24,7 @@ PHPUnit\Framework\TestCase
 |[test__constructFailedEmptyTransformationPosition](#imagekittesttest__constructfailedemptytransformationposition)|Failed initialization Missing Transformation Position|
 |[test__constructFailedEmptyUrlEndpoint](#imagekittesttest__constructfailedemptyurlendpoint)|Failed initialization Missing Url Endpoint|
 |[test__constructFailedInvalidTransformationPosition](#imagekittesttest__constructfailedinvalidtransformationposition)|Failed initialization Invalid Transformation Position|
+|[test__constructFailedInvalidURLEndpoint](#imagekittesttest__constructfailedinvalidurlendpoint)|Failed initialization Invalid URL Endpoint|
 |[test__constructSuccessful](#imagekittesttest__constructsuccessful)|Successful initialization|
 |[test__constructSuccessfulWithTransformationPositionPath](#imagekittesttest__constructsuccessfulwithtransformationpositionpath)|Successful initialization with TransformationPosition as Path|
 |[test__constructSuccessfulWithTransformationPositionQuery](#imagekittesttest__constructsuccessfulwithtransformationpositionquery)|Successful initialization with TransformationPosition as Query|
@@ -560,6 +561,30 @@ public test__constructFailedInvalidTransformationPosition (void)
 ```
 
 Failed initialization Invalid Transformation Position
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::test__constructFailedInvalidURLEndpoint
+
+**Description**
+
+```php
+public test__constructFailedInvalidURLEndpoint (void)
+```
+
+Failed initialization Invalid URL Endpoint
 
 
 

@@ -14,6 +14,7 @@ PHPUnit\Framework\TestCase
 
 | Name | Description |
 |------|-------------|
+|[testDeprecatedFileUploadIfSuccessful](#uploadtesttestdeprecatedfileuploadifsuccessful)||
 |[testFileUploadIfMissingDataForUpload](#uploadtesttestfileuploadifmissingdataforupload)||
 |[testFileUploadIfMissingDataUpload](#uploadtesttestfileuploadifmissingdataupload)||
 |[testFileUploadIfMissingFileParameter](#uploadtesttestfileuploadifmissingfileparameter)||
@@ -325,6 +326,30 @@ exactly $count times.|
 |toString|Returns a string representation of the test case.|
 | [usesDataProvider](https://secure.php.net/manual/en/phpunit\framework\testcase.usesdataprovider.php) | - |
 
+
+
+### UploadTest::testDeprecatedFileUploadIfSuccessful
+
+**Description**
+
+```php
+ testDeprecatedFileUploadIfSuccessful (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
 
 
 ### UploadTest::testFileUploadIfMissingDataForUpload
