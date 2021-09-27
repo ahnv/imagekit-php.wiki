@@ -19,6 +19,7 @@
 |[getDetails](#filegetdetails)|Get Details Of file|
 |[listFile](#filelistfile)|List File API|
 |[move](#filemove)|Move File API|
+|[rename](#filerename)|Rename File API|
 |[updateDetails](#fileupdatedetails)|Update File Details|
 
 
@@ -232,6 +233,35 @@ Move File API
 
 * `() $sourceFilePath`
 * `() $destinationPath`
+* `(\GuzzleHttpWrapper) $resource`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### File::rename
+
+**Description**
+
+```php
+public static rename ( $filePath,  $newFileName,  $purgeCache, \GuzzleHttpWrapper $resource)
+```
+
+Rename File API
+
+
+
+**Parameters**
+
+* `() $filePath`
+* `() $newFileName`
+* `() $purgeCache`
 * `(\GuzzleHttpWrapper) $resource`
 
 **Return Values**

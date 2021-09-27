@@ -28,6 +28,7 @@
 |[getMoveFolderEndpoint](#endpointsgetmovefolderendpoint)||
 |[getPurgeCacheApiStatusEndpoint](#endpointsgetpurgecacheapistatusendpoint)||
 |[getPurgeCacheEndpoint](#endpointsgetpurgecacheendpoint)||
+|[getRenameFileEndpoint](#endpointsgetrenamefileendpoint)||
 |[getUpdateFileDetailsEndpoint](#endpointsgetupdatefiledetailsendpoint)||
 |[getUploadFileEndpoint](#endpointsgetuploadfileendpoint)||
 
@@ -424,6 +425,30 @@
 
 ```php
  getPurgeCacheEndpoint (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### Endpoints::getRenameFileEndpoint
+
+**Description**
+
+```php
+ getRenameFileEndpoint (void)
 ```
 
 

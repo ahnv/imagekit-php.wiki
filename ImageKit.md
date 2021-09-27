@@ -47,6 +47,8 @@ The hamming distance between two pHash values determines how similar or differen
 |[purgeCacheApiStatus](#imagekitpurgecacheapistatus)|Get the status of submitted purge request.|
 |[purgeFileCacheApi](#imagekitpurgefilecacheapi)|This will purge CDN and ImageKit.io internal cache.|
 |[purgeFileCacheApiStatus](#imagekitpurgefilecacheapistatus)|Get the status of submitted purge request.|
+|[renameFile](#imagekitrenamefile)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter
+boolean to purge cache|
 |[updateDetails](#imagekitupdatedetails)|Update file details such as tags and customCoordinates attribute using update file detail API.|
 |[updateFileDetails](#imagekitupdatefiledetails)|Update file details such as tags and customCoordinates attribute using update file detail API.|
 |[upload](#imagekitupload)|You can upload files to ImageKit.io media library from your server-side using private API key authentication.|
@@ -805,6 +807,35 @@ Get the status of submitted purge request.
 **Parameters**
 
 * `() $requestId`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::renameFile
+
+**Description**
+
+```php
+public renameFile ( $filePath,  $newFileName,  $purgeCache)
+```
+
+This will rename a file. This method accepts the source file's path, new file name and an optional parameter
+boolean to purge cache
+
+
+
+**Parameters**
+
+* `() $filePath`
+* `() $newFileName`
+* `() $purgeCache`
 
 **Return Values**
 

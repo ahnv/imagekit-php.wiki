@@ -21,6 +21,7 @@ ImageKit\Resource\HttpRequest
 |[patch](#guzzlehttpwrapperpatch)||
 |[post](#guzzlehttpwrapperpost)||
 |[postMultipart](#guzzlehttpwrapperpostmultipart)||
+|[put](#guzzlehttpwrapperput)||
 |[rawPost](#guzzlehttpwrapperrawpost)||
 |[setDatas](#guzzlehttpwrappersetdatas)||
 |[setHeaders](#guzzlehttpwrappersetheaders)||
@@ -227,6 +228,30 @@ ImageKit\Resource\HttpRequest
 
 ```php
  postMultipart (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### GuzzleHttpWrapper::put
+
+**Description**
+
+```php
+ put (void)
 ```
 
 

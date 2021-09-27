@@ -49,6 +49,12 @@ PHPUnit\Framework\TestCase
 |[testPurgeFileCacheStatus](#filetesttestpurgefilecachestatus)||
 |[testPurgeFileCacheStatusWithoutRequestId](#filetesttestpurgefilecachestatuswithoutrequestid)||
 |[testPurgeFileCacheWithoutUrlPatrameter](#filetesttestpurgefilecachewithouturlpatrameter)||
+|[testRenameFileEmptyFilePath](#filetesttestrenamefileemptyfilepath)||
+|[testRenameFileEmptyNewFileName](#filetesttestrenamefileemptynewfilename)||
+|[testRenameFilePurgeCache](#filetesttestrenamefilepurgecache)||
+|[testRenameFilePurgeCacheFailed](#filetesttestrenamefilepurgecachefailed)||
+|[testRenameFilePurgeCacheFalse](#filetesttestrenamefilepurgecachefalse)||
+|[testRenameFileSuccess](#filetesttestrenamefilesuccess)||
 |[testUpdateFileDetailsWhenFileIDParameterIsNotPassed](#filetesttestupdatefiledetailswhenfileidparameterisnotpassed)||
 |[testUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed](#filetesttestupdatefiledetailswhenfileidtagsandcustomparameterispassed)||
 |[testUpdateFileDetailsWhenUpdateCustomCoordinatesAreInvalid](#filetesttestupdatefiledetailswhenupdatecustomcoordinatesareinvalid)||
@@ -1185,6 +1191,150 @@ exactly $count times.|
 
 ```php
  testPurgeFileCacheWithoutUrlPatrameter (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileEmptyFilePath
+
+**Description**
+
+```php
+ testRenameFileEmptyFilePath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileEmptyNewFileName
+
+**Description**
+
+```php
+ testRenameFileEmptyNewFileName (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFilePurgeCache
+
+**Description**
+
+```php
+ testRenameFilePurgeCache (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFilePurgeCacheFailed
+
+**Description**
+
+```php
+ testRenameFilePurgeCacheFailed (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFilePurgeCacheFalse
+
+**Description**
+
+```php
+ testRenameFilePurgeCacheFalse (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileSuccess
+
+**Description**
+
+```php
+ testRenameFileSuccess (void)
 ```
 
 
